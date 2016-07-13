@@ -4,7 +4,7 @@
 
 ##Setting up `euca2ools`
 
-Instructions are [here on Cornell's Redcloud wiki](https://www.cac.cornell.edu/wiki/index.php?title=How_do_I_download_credentials_to_use_with_euca2ools/API%3F)
+Instructions are [here on Cornell's Red Cloud wiki](https://www.cac.cornell.edu/wiki/index.php?title=How_do_I_download_credentials_to_use_with_euca2ools/API%3F)
 
 The first bullet, about installing `euca2ools`, can be ignored if one is using Redcloud and launched one of the images with `euca2ools` installed already as indicated in its description.
 
