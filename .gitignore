@@ -1,4 +1,6 @@
 *
 !.gitignore
+!euca2ools.md
 !Eucalyptus_basics.md
 !Image_Management.md
+!Shared-File-Systems.md
