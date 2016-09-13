@@ -1,4 +1,5 @@
 *
 !.gitignore
+!Creating_Spark_Cluster.md
 !Eucalyptus_basics.md
 !Image_Management.md

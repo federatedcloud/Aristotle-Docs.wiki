@@ -1,6 +1,6 @@
 ##EBS Images
 
-You are typically going to want to persist your EBS images. Be aware that if they are  _terminated_ (in the web interface or via the command line) they'll be destroyed; to avoid this, you should indicate that they are _not_ to be deleted on termination; this can be done when launching an EBS instance (it is a checkbox under "advanced options" when you launch an image; if you uncheck the box for "root directory" then the underlying volume will survive termination of its instance). It can also be done while the instance is running, using the command-line tools (explained [here](euca2ools).
+You are typically going to want to persist your EBS images. Be aware that if they are  _terminated_ (in the web interface or via the command line) they'll be destroyed; to avoid this, you should indicate that they are _not_ to be deleted on termination; this can be done when launching an EBS instance (it is a checkbox under "advanced options" when you launch an image; if you uncheck the box for "root directory" then the underlying volume will survive termination of its instance). It can also be done while the instance is running, using the command-line tools (explained [here](euca2ools)).
 
 ##Authentication
 
@@ -29,8 +29,8 @@ By default, when you start a Linux instance you pick ssh credentials to be inser
 7) Create user directories for them, so that they will be `cd`ed to them when they log in, eg (assuming one wishes the Linux group for the home directories to be the project group):
 
 	$ mkdir /home/fs01
-	$ mkdir /home/fs01/ab447
-	$ chown ab447:<project_id> /home/fs01/ab447/
+	$ mkdir /home/fs01/<account_id>
+	$ chown ab447:<project_id> /home/fs01/<account_id>/
 
 ####But what if a user needs root access?
 
