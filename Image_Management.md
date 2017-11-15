@@ -1,8 +1,8 @@
-##EBS Images
+## EBS Images
 
 You are typically going to want to persist your EBS images. Be aware that if they are  _terminated_ (in the web interface or via the command line) they'll be destroyed; to avoid this, you should indicate that they are _not_ to be deleted on termination; this can be done when launching an EBS instance (it is a checkbox under "advanced options" when you launch an image; if you uncheck the box for "root directory" then the underlying volume will survive termination of its instance). It can also be done while the instance is running, using the command-line tools (explained [here](euca2ools)).
 
-##Authentication
+## Authentication
 
 By default, when you start a Linux instance you pick ssh credentials to be inserted into the directory of the root user, which you can use to log in, as root. However, this isn't the best practice for _users_ of a Linux machine, particularly when multiple people wish to access the machine. We can set up an instance to allow access to CAC accounts so that users can log in as normal users.
 
@@ -30,9 +30,9 @@ By default, when you start a Linux instance you pick ssh credentials to be inser
 
 	$ mkdir /home/fs01
 	$ mkdir /home/fs01/<account_id>
-	$ chown ab447:<project_id> /home/fs01/<account_id>/
+	$ chown <account_id>:<project_id> /home/fs01/<account_id>/
 
-####But what if a user needs root access?
+#### But what if a user needs root access?
 
 The best way to allow privileged access to users is via `sudo`, which is documented [here](http://www.sudo.ws/intro.html). You edit the sudoers file with `visudo`, which is used in the same way as the `vi` editor:
 

@@ -1,4 +1,4 @@
-#Applications
+# Applications
 
 The Aristotle file server is accessible at 128.84.8.135. If you plan to use applications on a different cloud, or use the application from many instances on a large cloud, this solution will not work well. Instead, see [[Scalable File Access]].
 

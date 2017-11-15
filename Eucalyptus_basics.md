@@ -1,16 +1,16 @@
-#Introduction to Eucalyptus
+# Introduction to Eucalyptus
 
-Eucalyptus is an open-source cloud stack (basically a bunch of software which runs a cloud of Virtual Machines) compatible with the Amazon Web Services (AWS) Elastic Compute Cloud (EC2). Hewlett Packard purchased Eucalyptus in 2015 and added it to the Helion cloud division; the current major version is Eucalyptus 4. Of particular interest to us is that:
+Eucalyptus is an open-source cloud stack (basically a bunch of software which runs a cloud of Virtual Machines) compatible with the Amazon Web Services (AWS) Elastic Compute Cloud (EC2). Hewlett Packard purchased Eucalyptus in 2015 and added it to the Helion cloud division; the current version is Eucalyptus 4.4 and is being maintained by [DXC Technology](https://en.wikipedia.org/wiki/DXC_Technology). Of particular interest to us is that:
 
 * Eucalyptus behaves like EC2 (technically, duplicating the behaviour of the API); this doesn't just mean familiarity with one means familiarity with the other, it also means that the EC2 documentation--which may be more complete than the Eucalyptyus documentation--is very helpful, too.
 * Eucalyptus is relatively easy to move your virtual machines between EC2 and Eucalyptus. This is great when one might need the extra scale or instance variety available on EC2, or to take advantage of their spot-pricing model.
 
-####Useful Links
+#### Useful Links
 
 * [Amazon's EC2 page](http://aws.amazon.com/documentation/ec2/)
 * [Eucalyptus page](http://eucalyptus.com) (will redirect to current master page)
 
-##The basic idea
+## The basic idea
 
 A cloud acts like a black box in which you can demand that computers are created; you can access these computers remotely, or have them shut down (or altogether deleted!) on-command. These computers are _virtual machines_ (VMs), but in nearly all cases you can think of them as computers which aren't near you, which you have to access remotely. The cloud stack--Eucalyptus, for us--manages the creation, operation, maintenance, shut down, etc, of the VMs. As Eucalyptus uses the EC2 terminology, we will introduce (paraphrasing the AWS definitions reachable from the glossary link below) a few key terms which will be referenced repeatedly:
 
@@ -23,13 +23,13 @@ A cloud acts like a black box in which you can demand that computers are created
 
 You will mostly be working with instances, but understanding the terminology is necessary if you are to create and manage instances.
 
-####Useful links
+#### Useful links
 
 [EC2 glossary](http://docs.aws.amazon.com/general/latest/gr/glos-chap.html)
 
-##Dealing with your images
+## Dealing with your images
 
-###Point-and-click
+### Point-and-click
 
 Much of the management of your images can be done via the web interface, where you log in with:
 
@@ -39,27 +39,27 @@ Much of the management of your images can be done via the web interface, where y
 
 Once logged in, you can access the functionality to create volumes, make snapshots of your volumes, register images and launch instances.
 
-[CAC Eucalyptus 4 web interface](https://euca4.cac.cornell.edu/)
+[CAC Eucalyptus 4 web interface](https://euca44.cac.cornell.edu/)
 
-###From the command-line
+### From the command-line
 
 A more powerful, but also more complex, method for accessing your instances is via the `euca2ools` package, which, when set up with the right credentials exposes the same functionality as the AWS EC2 command line interface, with each corresponding command prepended with `euca-`; for example, the EC2 command `register-image` is, in Eucalyptus, `euca-register-image`.
 
-###Instances
+### Instances
 
-###EBS Images
+### EBS Images
 
 Most probably, you will often be using an EBS image on which you have installed software. An EBS instance corresponds to an underlying volume which has been registered as an image (remember that this means a snapshot of a volume has been made--which is, itself, a volume--and it's then been registered as an image). When you shut down that instance, it can be restarted, at which time you can also change the number of cores associated with that instance.
 
 The instance_id of an EBS instance persists through shutdowns and restarts. If you _terminate_ your EBS instance, by default it will be deleted. To prevent this, you can either set the `TerminateOnDelete` bit to `false` using Euca2ools as mentioned [here](euca2ools) or else when launching the instance, go to the "advanced" tab before launch and uncheck the "terminate on delete" checkbox for the root volume.
 
-Once an instance is set so that its volume is not deleted when the instance is terminated, obviously this can result in higher storage costs; for those EBS volumes you no longer want, you can delete them through the "Volumes" section of the euca4 interface, or else use `euca2ools` to delete them.
+Once an instance is set so that its volume is not deleted when the instance is terminated, obviously this can result in higher storage costs; for those EBS volumes you no longer want, you can delete them through the "Volumes" section of the euca44 interface, or else use `euca2ools` to delete them.
 
-###Data volumes
+### Data volumes
 
 
 
-####Useful links:
+#### Useful links:
 
-[euca2ools guide](http://docs.hpcloud.com/eucalyptus/4.2.1/#euca2ools-guide/)
+[euca2ools guide](https://docs.eucalyptus.com/eucalyptus/latest/#euca2ools-guide/index.html)
 [euca2ools page on this wiki](euca2ools)
