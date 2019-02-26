@@ -2,10 +2,10 @@
 !.gitignore
 !Docker.md
 !Linux-Instances.md
+!Networks.md
 !Nix.md
 !OpenStack-Basics.md
 !OpenStack-CLI.md
-!OpenStack.md
 !Shared-File-Systems.md
 !Windows-Instances.md
 
