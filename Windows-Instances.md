@@ -5,10 +5,10 @@ Windows Instances can be created and maintained on Aristotle using the OpenStack
 1. [[Log in|OpenStack-Basics#web-interface]] to the OpenStack Web Interface
 2. If you have not already, create a key pair
 3. If you have not already, create a security group.  Note that your security group should include the inbound RDP port (3389) rule from at least your current IP address so you can connect to it.
-4. **Optional:** Set up a Private Network
+4. **Optional:** Set up a [[Private Network|Networks#Private Networks]]
 5. Select Launch Instance from the Instances page, follow the instructions for [[launching a new instance|OpenStack-Basics#launch-an-instance]], and select one of the Windows images under the Source tab
 6. **Optional:** [[Create and attach a Volume|OpenStack-Basics#create-and-attach-a-volume]]
-7. **Optional:** Associate a Floating IP address (requires a Private Network)
+7. **Optional:** Associate a [[Floating IP address|Networks#Floating IP Addresses]] (requires a [[Private Network|Networks#Private Networks]])
 
 ## Accessing Instances
 

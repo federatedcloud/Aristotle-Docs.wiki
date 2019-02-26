@@ -76,8 +76,8 @@ These are the types of instances currently available on Aristotle OpenStack:
     * Get more details about the configuration by selecting the right-arrow on the left-hand side next to the name.
     * The "<tt>Total Disk</tt>" will show "0 GB" because the disk size will match the image you selected on the "<tt>Source</tt>" tab.
 7. For the "<tt>Networks</tt>" tab, two options are available:
-    1. You can make the instance available on the public net.  This is the simplest and most common selection.
-    2. You can select your own private network, which has to be set up before you launch an instance.
+    1. You can make the instance available on the [[public network|Networks#Public Network]].  This is the simplest and most common selection.
+    2. You can select your own [[private network|Networks#Private Networks]], which has to be set up before you launch an instance.
 8. On the "<tt>Security Groups</tt>" tab, select the security group you already created.
 9. On the "<tt>Key Pairs</tt>" tab, select the key pair you already created.
 

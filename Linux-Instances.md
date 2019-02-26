@@ -5,10 +5,10 @@ Linux Instances can be created and maintained on Aristotle using the OpenStack W
 1. [[Log in|OpenStack-Basics#web-interface]] to the OpenStack Web Interface
 2. If you have not already, create a key pair
 3. If you have not already, create a security group.  Note that your security group should include the inbound SSH rule so you can connect to it.
-4. **Optional:** Set up a Private Network
+4. **Optional:** Set up a [[Private Network|Networks#Private Networks]]
 5. Select Launch Instance from the Instances page, follow the instructions for [[launching a new instance|OpenStack-Basics#launch-an-instance]], and select one of the a CentOS or Ubuntu images under the Source tab
 6. **Optional:** [[Create and attach a Volume|OpenStack-Basics#create-and-attach-a-volume]]
-7. **Optional:** Associate a Floating IP address (requires a Private Network)
+7. **Optional:** Associate a [[Floating IP address|Networks#Floating IP Addresses]] (requires a [[Private Network|Networks#Private Networks]])
 
 Now that you have created and launched an instance, your next steps will be to connect to it and set up a new user account.
 

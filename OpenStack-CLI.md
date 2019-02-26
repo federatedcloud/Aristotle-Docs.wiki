@@ -11,6 +11,12 @@ either as root or as yourself, depending on where and how python is installed on
     export PATH=$PATH:$HOME/.local/bin
 ```
 
+
+## Installation from  NixOS/Nix
+
+Just use a `nix-shell` wrapper for installing the pip dependencies mentioned above: https://github.com/federatedcloud/openstack-nix-shell
+
+
 ## Download OpenStack RC File
 
 1. Using your web browser, Go to https://redcloud.cac.cornell.edu/dashboard/project/api_access/.
