@@ -1,11 +1,15 @@
+# Overview
+
+A file server configuration is [available on GitHub](https://github.com/federatedcloud/NixOSConfigurations/blob/master/fileServer/configuration.nix). Currently, we no longer run the file server, but can launch it again on demand, or users can use the existing configuration to launch their own file server with minimal changes.
+
 # Applications
 
 The Aristotle file server is accessible at 128.84.8.135. If you plan to use applications on a different cloud, or use the application from many instances on a large cloud, this solution will not work well. Instead, see [[Scalable File Access]].
 
 Currently we have [NFS](https://en.wikipedia.org/wiki/Network_File_System) and [SMB](https://en.wikipedia.org/wiki/Server_Message_Block) (via [Samba](https://en.wikipedia.org/wiki/Samba)) supported for our applications server. NFS is generally faster than SMB, but is difficult to support on Windows clients. Users may also be interested in quickly accessing files without setting up a specific server; if they are running Linux, they can quickly use [SSHFS](https://en.wikipedia.org/wiki/SSHFS) as long as the SSH port (22) is open and SSH server is running. Note that SSHFS will be somewhat slower than even SMB.
 
-## Installed Applications
- * [[MATLAB]] (Windows)
+## Installed Application Examples
+ * MATLAB can be served from this system, or you can use a MATLAB-ready image.
 
 ## Accessing Applications via NFS
 
