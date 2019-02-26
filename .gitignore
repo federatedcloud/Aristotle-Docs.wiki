@@ -1,5 +1,11 @@
 *
 !.gitignore
-!Creating_Spark_Cluster.md
-!Eucalyptus_basics.md
-!Image_Management.md
+!Docker.md
+!Linux-Instances.md
+!Nix.md
+!OpenStack-Basics.md
+!OpenStack-CLI.md
+!OpenStack.md
+!Shared-File-Systems.md
+!Windows-Instances.md
+
