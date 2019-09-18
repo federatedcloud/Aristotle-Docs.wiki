@@ -12,7 +12,7 @@ either as root or as yourself, depending on where and how python is installed on
 ```
 
 
-## Installation from  NixOS/Nix
+### Installation from  NixOS/Nix
 
 Just use a `nix-shell` wrapper for installing the pip dependencies mentioned above: https://github.com/federatedcloud/openstack-nix-shell
 
